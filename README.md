@@ -151,6 +151,8 @@ Calculs avec **correction de continuité** (`scipy.stats.norm`) :
 
 **Conclusion :** système fiable et **stable** (faible dispersion).
 
+![Histogramme des simulations B(20, 0.95)](p2_histogramme.png)
+
 ---
 
 ## 5. Problème 3 — Régression linéaire
@@ -199,6 +201,8 @@ itérativement (η = taux d'apprentissage) jusqu'à convergence.
 
 Graphique `p3_regression.png` : nuage de points, droite de régression, et
 **point moyen G marqué d'une croix**.
+
+![Régression linéaire de la population mondiale](p3_regression.png)
 
 ---
 
@@ -251,6 +255,8 @@ A = 2·z·s/√n < 0,1   ⇒   n > (2·z·s / 0,1)²  ≈ 1318
 - **Q8 :** calcul automatique de la taille minimale (1318).
 - **Q9 — Interprétation :** la précision d'estimation varie en **1/√n** : plus
   l'échantillon est grand, plus l'intervalle se resserre.
+
+![Distribution des longueurs des abeilles](p4_histogramme.png)
 
 ---
 
