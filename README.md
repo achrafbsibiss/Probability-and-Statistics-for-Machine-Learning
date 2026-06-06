@@ -2,7 +2,6 @@
 
 **ENSET Mohammedia — Université Hassan II Casablanca**
 Département mathématiques et informatique
-Responsable : Prof. Hasan KARJOUN
 
 Ce dépôt contient les solutions Python complètes des **4 problèmes**. Chaque
 fichier répond aux questions **théoriques** (détaillées en commentaire en tête
