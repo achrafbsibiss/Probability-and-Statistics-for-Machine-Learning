@@ -1,8 +1,5 @@
 # Travail à rendre — Probabilités et Statistique pour Machine Learning
 
-**ENSET Mohammedia — Université Hassan II Casablanca**
-Département mathématiques et informatique
-
 Ce dépôt contient les solutions Python complètes des **4 problèmes**. Chaque
 fichier répond aux questions **théoriques** (détaillées en commentaire en tête
 de fichier) **et** aux questions **numériques / simulation** (affichées à
